@@ -1,0 +1,9 @@
+{
+ "version": "1.1.0",
+ "min_base": "1.1.0",
+ "notes": "메일·Slack 메뉴 분리, Slack 대화형 화면과 답장, IBK(BC카드) 명세서 읽기, 자동 업데이트",
+ "file": "DayDesk-1.1.0.zip",
+ "sha256": "aec8ad9d585e380de52e7bb6236f53131b06aa89601c16aa9c9d0be71e4586ff",
+ "sig": "WeqZ/AhNT9JtIyhwuGZjk2d4hDkYCWbCYJGcQcs9uDsFJSdsP2RFrXbPoNhFCa2UbqaxlJKM5q8+M7qKiIWGAA==",
+ "installer_url": "https://github.com/lemonhcps-wq/DayDesk-updates/releases/latest"
+}
