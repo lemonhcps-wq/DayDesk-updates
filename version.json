@@ -1,9 +1,9 @@
 {
- "version": "1.1.0",
+ "version": "1.1.1",
  "min_base": "1.1.0",
- "notes": "메일·Slack 메뉴 분리, Slack 대화형 화면과 답장, IBK(BC카드) 명세서 읽기, 자동 업데이트",
- "file": "DayDesk-1.1.0.zip",
- "sha256": "aec8ad9d585e380de52e7bb6236f53131b06aa89601c16aa9c9d0be71e4586ff",
- "sig": "WeqZ/AhNT9JtIyhwuGZjk2d4hDkYCWbCYJGcQcs9uDsFJSdsP2RFrXbPoNhFCa2UbqaxlJKM5q8+M7qKiIWGAA==",
+ "notes": "Slack 채팅에서 그림 붙여넣기(Ctrl+V) · 파일 첨부 · 파일 끌어다 놓기로 보내기",
+ "file": "DayDesk-1.1.1.zip",
+ "sha256": "b0fa0bdd094dbc5ac20f542a22eed17a61b3cc593148230e51337a697354f369",
+ "sig": "9L4Iy4EHEsG6NLaL7F0pZO2FJt8UrCK+MlSGG43g8tVzAIGaQW08Zxf5KpncMveI9UcqJ/MulTia8i95LnUCDA==",
  "installer_url": "https://github.com/lemonhcps-wq/DayDesk-updates/releases/latest"
 }
