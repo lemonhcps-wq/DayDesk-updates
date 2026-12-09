@@ -1,9 +1,9 @@
 {
- "version": "1.1.1",
+ "version": "1.1.2",
  "min_base": "1.1.0",
- "notes": "Slack 채팅에서 그림 붙여넣기(Ctrl+V) · 파일 첨부 · 파일 끌어다 놓기로 보내기",
- "file": "DayDesk-1.1.1.zip",
- "sha256": "b0fa0bdd094dbc5ac20f542a22eed17a61b3cc593148230e51337a697354f369",
- "sig": "9L4Iy4EHEsG6NLaL7F0pZO2FJt8UrCK+MlSGG43g8tVzAIGaQW08Zxf5KpncMveI9UcqJ/MulTia8i95LnUCDA==",
+ "notes": "Slack 대화 제목 아래 빈 공간 제거, 안 읽은 것만 보기가 메일·Slack 에 따로 적용",
+ "file": "DayDesk-1.1.2.zip",
+ "sha256": "c69965a8d3dee9b66ca27d28f8d355166ec93de72d6e5fbe0cf1af79daaf539b",
+ "sig": "WIyXE+VDk3WfFdAjEeBNk+Th2ycUSacbG3hvCxp5zg1TEdJDztNX/3JvUBsYV1XuTX9OZM2Hqy+761i4m+71Bg==",
  "installer_url": "https://github.com/lemonhcps-wq/DayDesk-updates/releases/latest"
 }
