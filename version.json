@@ -1,9 +1,9 @@
 {
- "version": "1.1.4",
+ "version": "1.1.5",
  "min_base": "1.1.0",
- "notes": "메일 본문의 표를 표로 표시, 할 일을 오늘부터 가까운 날짜 순으로, Slack 에서 직접 쓴 내 메시지도 대화에 표시",
- "file": "DayDesk-1.1.4.zip",
- "sha256": "63d12e96fd7aa376b430b0be480a0db18d70e1d1481aa520c6c9ea1c18790b96",
- "sig": "9UC8jiNCq6D+vjzn0bsEY2ywrfulkg9PgxTW4XfYjzbNcy5Lptp+VOuzbblzQpFkA7Ak9TaTQ2iHGnrCSc3FAw==",
+ "notes": "구글 캘린더 연결 방법 안내 개선, 사용 중인 연결 파일 표시, 403 access_denied 안내",
+ "file": "DayDesk-1.1.5.zip",
+ "sha256": "cdcb98f1be3041f2a96a23e7399de0c442fe0f95335651e631c3a7e0dc94b38a",
+ "sig": "UKX5mO7eAXZvwYj3e8vyKSgMMYG8xrGaeVHH0nvcDEoXdxmAHAUT+20suEWY2cxnrcuq74MLCqmL9ecHd5I+Cw==",
  "installer_url": "https://github.com/lemonhcps-wq/DayDesk-updates/releases/latest"
 }
