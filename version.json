@@ -1,9 +1,9 @@
 {
- "version": "1.1.5",
+ "version": "1.1.6",
  "min_base": "1.1.0",
- "notes": "구글 캘린더 연결 방법 안내 개선, 사용 중인 연결 파일 표시, 403 access_denied 안내",
- "file": "DayDesk-1.1.5.zip",
- "sha256": "cdcb98f1be3041f2a96a23e7399de0c442fe0f95335651e631c3a7e0dc94b38a",
- "sig": "UKX5mO7eAXZvwYj3e8vyKSgMMYG8xrGaeVHH0nvcDEoXdxmAHAUT+20suEWY2cxnrcuq74MLCqmL9ecHd5I+Cw==",
+ "notes": "글꼴을 윈도우에서 쓰는 글꼴(시스템 글꼴)로 맞춤",
+ "file": "DayDesk-1.1.6.zip",
+ "sha256": "c58f99f15fc63b4dba70781dc99b54b8540f8ed81478e7d9b940810e8d02e211",
+ "sig": "wms5x7rzNFTzUb4GU/ARN6jAHkcBVrhX8NNwPJiN3i6/MiCNW64i1rzo7I6dvS7dh4s3jmK0SLKJ8aUpTaO3Cg==",
  "installer_url": "https://github.com/lemonhcps-wq/DayDesk-updates/releases/latest"
 }
