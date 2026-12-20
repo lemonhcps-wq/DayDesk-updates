@@ -1,9 +1,9 @@
 {
- "version": "1.1.6",
+ "version": "1.1.7",
  "min_base": "1.1.0",
- "notes": "글꼴을 윈도우에서 쓰는 글꼴(시스템 글꼴)로 맞춤",
- "file": "DayDesk-1.1.6.zip",
- "sha256": "c58f99f15fc63b4dba70781dc99b54b8540f8ed81478e7d9b940810e8d02e211",
- "sig": "wms5x7rzNFTzUb4GU/ARN6jAHkcBVrhX8NNwPJiN3i6/MiCNW64i1rzo7I6dvS7dh4s3jmK0SLKJ8aUpTaO3Cg==",
+ "notes": "폴더 관리(FolderDesk) 연결: 왼쪽 메뉴의 \"폴더 관리 열기\", 폴더 열기가 폴더 관리로 열림",
+ "file": "DayDesk-1.1.7.zip",
+ "sha256": "0574ebc1d30e78dcef701a692093122586c71a422a988854b18181d501b13176",
+ "sig": "MHs58LcDP+I0FWrhDwc/JwUl84O7AkXOjykh1aLZSJvh8PP3S8KofuLPvtuRk20OHGDLhuA8mYs/d5ayBj+2CA==",
  "installer_url": "https://github.com/lemonhcps-wq/DayDesk-updates/releases/latest"
 }
